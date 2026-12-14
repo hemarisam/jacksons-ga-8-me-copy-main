@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnriwmfhxhav0"
+path="res://.godot/imported/machine gun2.mp3-ff50e19fe79bc753d6a40bdd09c6a539.mp3str"
+
+[deps]
+
+source_file="res://machine gun2.mp3"
+dest_files=["res://.godot/imported/machine gun2.mp3-ff50e19fe79bc753d6a40bdd09c6a539.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
